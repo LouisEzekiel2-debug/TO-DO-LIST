@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  .container {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: background 0.3s ease, color 0.3s, box-shadow 0.3s ease;
+  }
+  
+  li, input, button {
+    transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
+  }
+  h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .input-section {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  #taskInput {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  #addBtn {
+    margin-left: 10px;
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  #addBtn:hover {
+    background: #0056b3;
+  }
+  #clearBtn {
+    margin-left: 10px;
+    padding: 8px 15px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  #clearBtn:hover {
+    background: #a71d2a;
+  }
+  
+  ul {
+    list-style: none;
+    margin-top: 20px;
+  }
+  
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  
+  li.completed {
+    text-decoration: line-through;
+    color: #888;
+  }
+  
+  .deleteBtn {
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  /* Theme toggle button */
+#themeToggle {
+    display: block;
+    margin: 0 auto 15px auto;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+  }
+  #themeToggle:hover {
+    background: #555;
+  }
+  
+  /* Dark mode styles */
+  body.dark-mode {
+    background: #121212;
+  }
+  
+  body.dark-mode .container {
+    background: #1e1e1e;
+    color: #eee;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  }
+  
+  body.dark-mode input,
+  body.dark-mode #addBtn,
+  body.dark-mode #clearBtn {
+    background: #2a2a2a;
+    color: #eee;
+    border: 1px solid #444;
+  }
+  
+  body.dark-mode #addBtn {
+    background: #0066ff;
+  }
+  
+  body.dark-mode #clearBtn {
+    background: #b31d2a;
+  }
+  
+  body.dark-mode li {
+    background: #2a2a2a;
+    color: #eee;
+  }
+  #dateTime {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+  
+  body.dark-mode #dateTime {
+    color: #aaa;
+  }
+  /* 📱 Responsive Design */
+@media (max-width: 480px) {
+    .container {
+      width: 90%;
+      padding: 15px;
+    }
+  
+    h1 {
+      font-size: 20px;
+    }
+  
+    #taskInput {
+      font-size: 14px;
+    }
+  
+    #addBtn, #clearBtn, #themeToggle {
+      padding: 6px 10px;
+      font-size: 13px;
+    }
+  
+    li {
+      font-size: 14px;
+      padding: 8px;
+    }
+  }
